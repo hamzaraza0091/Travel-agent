@@ -1,0 +1,173 @@
+{
+  "preferred_airlines": [],
+  "favorite_destinations": [
+    "Dubai",
+    "London"
+  ],
+  "budget_style": "budget",
+  "food_preferences": [],
+  "travel_history": [
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 45000
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "London",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 5000
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1000
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    },
+    {
+      "destination": "Dubai",
+      "interests": [
+        "Beaches",
+        "Shopping",
+        "Food"
+      ],
+      "budget": 1500
+    }
+  ]
+}

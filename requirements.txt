@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-openai
+langchain-groq
+langchain-community
+tavily-python
+pydantic
+streamlit
+python-dotenv
+reportlab            # optional for PDF export
+faiss-cpu            # optional RAG
+chromadb             # optional RAG
